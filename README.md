@@ -2,7 +2,9 @@
 
 Codex Aura is a Linux screensaver that shows what Codex is doing in VS Code. Watch light ribbons, glass bubbles, northern lights, a starfield, or nine classic scenes while you wait for a turn to finish.
 
-![Aero Ribbons scene](docs/ribbons.png)
+![Codex Aura settings with an Aero Ribbons preview, scene picker, and idle controls](docs/settings.png)
+
+[Full-screen view](#what-the-status-means) · [Aero Ribbons without the overlay](docs/ribbons.png)
 
 ## Install
 
@@ -67,6 +69,10 @@ mv ~/.config/autostart/codex-aura.desktop ~/.config/autostart/codex-aura.desktop
 The tray’s automatic screensaver switch is the easier way to keep Aura installed but inactive.
 
 ## What the status means
+
+![Northern Lights screensaver showing the clock and one active Codex conversation](docs/screensaver.png)
+
+*Both screenshots use sample Codex activity.*
 
 Aura observes the local extension process and its session lifecycle events every two seconds. It scans for newly created sessions every six seconds. It shows **Working**, **Done**, **Waiting for you** when an observable input/approval request is pending, **Interrupted**, **Error**, **Ready**, and **Extension offline**. Several VS Code conversations can be active at once. Root CLI processes and spawned agent logs are excluded from the main conversation count.
 
