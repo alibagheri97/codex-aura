@@ -1,0 +1,9 @@
+{
+  "id": "flying-objects",
+  "name": "3D Flying Objects",
+  "description": "Chrome rings, ribbons, and exploding shapes drift and spin.",
+  "tag": "XP INSPIRED",
+  "accent": "#98c5ff",
+  "collection": "classic",
+  "script": "scene.js"
+}

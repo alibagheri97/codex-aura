@@ -1,0 +1,9 @@
+{
+  "id": "flower-box",
+  "name": "3D Flower Box",
+  "description": "A colorful mesh tumbles, blooms, and changes shape.",
+  "tag": "95 \u2192 XP",
+  "accent": "#a0e990",
+  "collection": "classic",
+  "script": "scene.js"
+}

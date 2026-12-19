@@ -1,0 +1,9 @@
+{
+  "id": "mystify",
+  "name": "Mystify",
+  "description": "Bouncing neon polygons leave a rainbow of geometric trails.",
+  "tag": "XP NOSTALGIA",
+  "accent": "#fc92e8",
+  "collection": "classic",
+  "script": "scene.js"
+}

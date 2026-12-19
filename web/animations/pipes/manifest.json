@@ -1,0 +1,9 @@
+{
+  "id": "pipes",
+  "name": "3D Pipes",
+  "description": "Metallic pipes build a colorful maze in three dimensions.",
+  "tag": "WINDOWS CLASSIC",
+  "accent": "#fa8072",
+  "collection": "classic",
+  "script": "scene.js"
+}

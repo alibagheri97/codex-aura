@@ -1,0 +1,9 @@
+{
+  "id": "maze",
+  "name": "3D Maze",
+  "description": "A first-person journey through red brick corridors.",
+  "tag": "WINDOWS 95 / 98",
+  "accent": "#d49873",
+  "collection": "classic",
+  "script": "scene.js"
+}

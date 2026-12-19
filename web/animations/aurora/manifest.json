@@ -1,0 +1,8 @@
+{
+  "id": "aurora",
+  "name": "Northern Lights",
+  "description": "A slow dance of emerald light and violet haze.",
+  "tag": "MODERN AMBIENT",
+  "accent": "#94e4c6",
+  "script": "scene.js"
+}

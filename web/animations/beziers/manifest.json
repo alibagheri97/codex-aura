@@ -1,0 +1,9 @@
+{
+  "id": "beziers",
+  "name": "Beziers",
+  "description": "Colorful curves trace a familiar dance across pure black.",
+  "tag": "WINDOWS CLASSIC",
+  "accent": "#c2abff",
+  "collection": "classic",
+  "script": "scene.js"
+}

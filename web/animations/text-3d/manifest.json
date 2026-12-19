@@ -1,0 +1,9 @@
+{
+  "id": "text-3d",
+  "name": "3D Text",
+  "description": "Rotating, extruded chrome lettering with an XP-era feel.",
+  "tag": "XP NOSTALGIA",
+  "accent": "#8ce5d9",
+  "collection": "classic",
+  "script": "scene.js"
+}

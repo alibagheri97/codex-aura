@@ -1,0 +1,8 @@
+{
+  "id": "calm-orbit",
+  "name": "Calm Orbit",
+  "description": "A slow orbit of soft light.",
+  "tag": "CUSTOM",
+  "accent": "#a5e3d6",
+  "script": "scene.js"
+}

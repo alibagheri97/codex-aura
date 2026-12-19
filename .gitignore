@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.codebase-memory/
+
+# Local desktop captures and service checks may contain workspace details.
+/docs/*-preview.png
+/docs/*service-check.json
+/docs/VERIFICATION.md
+.venv/
+.env

@@ -1,0 +1,9 @@
+{
+  "id": "flying-windows",
+  "name": "Flying Windows",
+  "description": "Four-color window flags fly out of the darkness.",
+  "tag": "RETRO WINDOWS",
+  "accent": "#f1c563",
+  "collection": "classic",
+  "script": "scene.js"
+}

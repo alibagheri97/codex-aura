@@ -1,0 +1,8 @@
+{
+  "id": "bubbles",
+  "name": "Glass Bubbles",
+  "description": "Weightless, iridescent bubbles in a midnight sky.",
+  "tag": "AERO CLASSIC",
+  "accent": "#a5c7f5",
+  "script": "scene.js"
+}

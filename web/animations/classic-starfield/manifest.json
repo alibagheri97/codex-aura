@@ -1,0 +1,9 @@
+{
+  "id": "classic-starfield",
+  "name": "Starfield Simulation",
+  "description": "The original feeling: white stars, black sky, endless flight.",
+  "tag": "OLD SCHOOL",
+  "accent": "#d8e8ff",
+  "collection": "classic",
+  "script": "scene.js"
+}

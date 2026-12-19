@@ -1,0 +1,8 @@
+{
+  "id": "ribbons",
+  "name": "Aero Ribbons",
+  "description": "Luminous ribbons with a familiar Windows 7 spirit.",
+  "tag": "WIN 7 INSPIRED",
+  "accent": "#a0e2cf",
+  "script": "scene.js"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "starfield",
+  "name": "Deep Space",
+  "description": "A quiet journey through a field of distant stars.",
+  "tag": "COSMIC CALM",
+  "accent": "#c0b6ff",
+  "script": "scene.js"
+}
